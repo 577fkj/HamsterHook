@@ -1,0 +1,9 @@
+Package: cn.fkj233.hamsterhook
+Name: HamsterHook
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Hamster Unlock vip
+Maintainer: fkj
+Author: fkj
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
